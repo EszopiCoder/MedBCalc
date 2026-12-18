@@ -14,7 +14,7 @@ Pricing files are reported each quarter and can be found at the following [link]
 | --- | --- | --- | --- | --- | --- | --- |
 | Immunosuppressant | J7500 | IMURAN (azathioprine) | 50 mg | 25 mg, 50 mg, 75 mg, 100 mg | 20 |
 | Immunosuppressant | J7502 | NEORAL (cyclosporine) | 100 mg | 100 mg | 20 |
-| Immunosuppressant | J7503 | ENVARSUS XR (tacrolimus ER) | 0.25 mg | 0.75 mg, 1 mg, 4 mg | 20 |
+| Immunosuppressant | J7503 | ENVARSUS XR (tacrolimus ER) | 0.25 mg | 0.75 mg, 1 mg, 4 mg | 19.844 |
 | Immunosuppressant | J7507 | PROGRAF (tacrolimus) | 1 mg | 0.5 mg, 1 mg, 5 mg | 20 |
 | Immunosuppressant | J7508 | ASTAGRAF XL (tacrolimus ER) | 0.1 mg | 0.5 mg, 1 mg, 5 mg | 20 |
 | Immunosuppressant | J7509 | methylPREDNISolone | 4 mg | 4 mg, 8 mg, 16 mg, 32 mg | 20 |
@@ -23,14 +23,15 @@ Pricing files are reported each quarter and can be found at the following [link]
 | Immunosuppressant | J7514 &rarr; J7530 | MYHIBBIN (mycophenolate mofetil) | 100 mg | 200 mg | 19.156 | ~~Added January 2026~~ Deprecated October 2026 |
 | Immunosuppressant | J7515 | NEORAL (cyclosporine) | 25 mg | 25 mg | 20 |
 | Immunosuppressant | J7517 &rarr; J7524 | CELLCEPT (mycophenolate mofetil) | 250 mg | 250 mg, 500 mg | 20 | Deprecated October 2026 |
-| Immunosuppressant | J7518 | MYFORTIC (mycophenolic acid) | 180 mg | 180 mg, 360 mg | 20 |
+| Immunosuppressant | J7518 | MYFORTIC (mycophenolic acid) | 180 mg | 180 mg, 360 mg | 20 | Deprecated December 2026 |
 | Immunosuppressant | J7520 | RAPAMUNE (sirolimus) | 1 mg | 0.5 mg, 1 mg | 20 |
-| Immunosuppressant | J7521 | PROGRAF Granules (tacrolimus) | 0.1 mg | 0.2 mg, 1 mg | 20 | Added April 2025 |
+| Immunosuppressant | J7521 | PROGRAF Granules (tacrolimus) | 0.1 mg | 0.2 mg, 1 mg | 1.060 | Added April 2025 |
 | Immunosuppressant | J7524 | CELLCEPT (mycophenolate mofetil) | 5 mg | 250 mg, 500 mg | 20 | Added October 2026 |
 | Immunosuppressant | J7527 | ZORTRESS (everolimus) | 0.25 mg | 0.25 mg, 0.5 mg, 0.75 mg | 20 |
 | Immunosuppressant | J7528 &rarr; J7529 | CELLCEPT susp (mycophenolate mofetil) | 100 mg | 200 mg/mL | 20 | ~~Added January 2026~~ Deprecated October 2026 |
 | Immunosuppressant | J7529 | CELLCEPT susp (mycophenolate mofetil) | 5 mg | 200 mg/mL | 20 | Added October 2026 |
-| Immunosuppressant | J7530 | MYHIBBIN (mycophenolate mofetil) | 5 mg | 200 mg | 18.875 | Added October 2026 (Inflation-adjusted coinsurance) |
+| Immunosuppressant | J7530 | MYHIBBIN (mycophenolate mofetil) | 5 mg | 200 mg | 18.926 | Added October 2026 (Inflation-adjusted coinsurance) |
+| Immunosuppressant | J7532 | MYFORTIC (mycophenolic acid) | 5 mg | 180 mg, 360 mg | 20 | Added January 2027 |
 | Oncology | J8520 &rarr; J8522 | XELODA (capecitabine)	| 150 mg	| 150 mg	| 20 | Deprecated October 2025 |
 | Oncology | J8521 &rarr; J8522	| XELODA (capecitabine)	| 500 mg	| 500 mg	| 20 | Deprecated October 2025 |
 | Oncology | J8522	| XELODA (capecitabine)	| 50 mg	| 150 mg, 500 mg	| 20 | Added October 2025 |
