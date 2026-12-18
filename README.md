@@ -23,7 +23,7 @@ Pricing files are reported each quarter and can be found at the following [link]
 | Immunosuppressant | J7514 &rarr; J7530 | MYHIBBIN (mycophenolate mofetil) | 100 mg | 200 mg | 19.156 | ~~Added January 2026~~ Deprecated October 2026 |
 | Immunosuppressant | J7515 | NEORAL (cyclosporine) | 25 mg | 25 mg | 20 |
 | Immunosuppressant | J7517 &rarr; J7524 | CELLCEPT (mycophenolate mofetil) | 250 mg | 250 mg, 500 mg | 20 | Deprecated October 2026 |
-| Immunosuppressant | J7518 | MYFORTIC (mycophenolic acid) | 180 mg | 180 mg, 360 mg | 20 | Deprecated December 2026 |
+| Immunosuppressant | J7518 &rarr; J7532 | MYFORTIC (mycophenolic acid) | 180 mg | 180 mg, 360 mg | 20 | Deprecated December 2026 |
 | Immunosuppressant | J7520 | RAPAMUNE (sirolimus) | 1 mg | 0.5 mg, 1 mg | 20 |
 | Immunosuppressant | J7521 | PROGRAF Granules (tacrolimus) | 0.1 mg | 0.2 mg, 1 mg | 1.060 | Added April 2025 |
 | Immunosuppressant | J7524 | CELLCEPT (mycophenolate mofetil) | 5 mg | 250 mg, 500 mg | 20 | Added October 2026 |
